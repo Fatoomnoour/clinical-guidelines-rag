@@ -1,6 +1,6 @@
 # Clinical Guidelines RAG
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Fatoomnoour/clinical-guidelines-rag/blob/main/Clinical_Guidelines_RAG_Portfolio_Complete.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Fatoomnoour/clinical-guidelines-rag/blob/main/Clinical_Guidelines_RAG_Prototype.ipynb)
 
 An end-to-end Retrieval-Augmented Generation (RAG) prototype that answers questions using evidence retrieved exclusively from an uploaded clinical guideline. It returns page-level citations when sufficient evidence is available and abstains when the document does not support an answer.
 
@@ -76,7 +76,7 @@ Cited Answer or Safe Abstention
 
 ```text
 clinical-guidelines-rag/
-├── Clinical_Guidelines_RAG_Portfolio_Complete.ipynb
+├── Clinical_Guidelines_RAG_Prototype.ipynb
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
@@ -94,7 +94,7 @@ The evaluation and screenshot directories can be added after running the noteboo
 
 ## How to Run
 
-1. Open `Clinical_Guidelines_RAG_Portfolio_Complete.ipynb` in Google Colab using the badge at the top of this page.
+1. Open `Clinical_Guidelines_RAG_Prototype.ipynb` in Google Colab using the badge at the top of this page.
 2. Create a Gemini API key in Google AI Studio.
 3. In Colab, open **Secrets** from the left sidebar.
 4. Add a secret named `GEMINI_API_KEY`.
