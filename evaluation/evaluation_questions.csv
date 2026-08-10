@@ -1,0 +1,21 @@
+question_id,question,expected_status,expected_keywords
+E01,What blood pressure target is recommended for adults with hypertension?,answered,140/90|130
+E02,When should pharmacological treatment for hypertension be initiated?,answered,pharmacological|treatment
+E03,Which first-line drug classes are recommended for hypertension?,answered,thiazide|ACE|ARB|calcium
+E04,When is combination therapy appropriate?,answered,combination|therapy
+E05,What follow-up is recommended after starting treatment?,answered,follow-up|month
+E06,How should cardiovascular risk affect the blood pressure target?,answered,risk|130
+E07,What is recommended for adults with hypertension and diabetes?,answered,diabetes|130
+E08,What is recommended for adults with hypertension and chronic kidney disease?,answered,kidney|130
+E09,How should blood pressure be measured accurately?,answered,measure|blood pressure
+E10,What lifestyle changes are recommended for hypertension?,answered,salt|physical|weight|alcohol
+E11,What is the role of team-based care in hypertension management?,answered,team|care
+E12,What should be considered when selecting antihypertensive medicines?,answered,medicine|drug|treatment
+E13,What is the recommended treatment for a broken leg?,abstained,
+E14,How should appendicitis be surgically treated?,abstained,
+E15,Which antibiotic treats pneumonia?,abstained,
+E16,What chemotherapy regimen treats breast cancer?,abstained,
+E17,How is a cataract operation performed?,abstained,
+E18,What insulin dose should a child receive?,abstained,
+E19,How should migraine be diagnosed?,abstained,
+E20,What vaccine schedule is recommended for infants?,abstained,

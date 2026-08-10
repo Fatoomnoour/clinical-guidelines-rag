@@ -1,0 +1,6 @@
+pymupdf
+chromadb
+sentence-transformers
+google-genai
+pandas
+gradio

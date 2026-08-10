@@ -1,0 +1,25 @@
+# API keys and environment variables
+.env
+.env.*
+*.key
+secrets.json
+
+# Vector database
+chroma_db/
+clinical_rag/chroma_db/
+
+# Uploaded documents
+*.pdf
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary Gradio files
+gradio_cached_examples/
+flagged/
